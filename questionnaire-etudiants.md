@@ -88,15 +88,40 @@ Les réponses sont utilisées uniquement pour préparer le module. Ne mettez pas
 
 ## 6. Usage de l'IA
 
-- Utilisez-vous des outils d'IA générative (ChatGPT, Claude, Copilot, Cursor, etc.) dans la vie courante ? [ ] Jamais &nbsp;&nbsp; [ ] Parfois &nbsp;&nbsp; [ ] Souvent &nbsp;&nbsp; [ ] Tous les jours
+Cochez les cases avec un `x` (`[x]`). Écrivez vos réponses sous chaque « Réponse : », sur plusieurs lignes si besoin, en les indentant de 4 espaces.
+
+- Utilisez-vous des outils d'IA générative (ChatGPT, Claude, Copilot, Cursor, etc.) dans la vie courante ?
+  - [ ] Jamais
+  - [ ] Parfois
+  - [ ] Souvent
+  - [ ] Tous les jours
 - Et pour vos études (rédaction, compréhension de cours, révisions) ? Lesquels et pour quoi faire :
+  - Réponse :
 - Dans le développement logiciel, que faites-vous avec l'IA ?
-  [ ] Compléter du code &nbsp;&nbsp; [ ] Générer des fonctions ou des classes &nbsp;&nbsp; [ ] Écrire des tests &nbsp;&nbsp; [ ] Refactorer &nbsp;&nbsp; [ ] Expliquer du code existant &nbsp;&nbsp; [ ] Déboguer &nbsp;&nbsp; [ ] Utiliser un agent de codage autonome &nbsp;&nbsp; [ ] Rien de tout cela
-- Votre entreprise d'alternance encadre-t-elle l'usage de l'IA (outils autorisés, interdits, règles de confidentialité) ? :
+  - [ ] Compléter du code
+  - [ ] Générer des fonctions ou des classes
+  - [ ] Écrire des tests
+  - [ ] Refactorer
+  - [ ] Expliquer du code existant
+  - [ ] Déboguer
+  - [ ] Utiliser un agent de codage autonome
+  - [ ] Rien de tout cela
+- Votre entreprise d'alternance encadre-t-elle l'usage de l'IA (outils autorisés, interdits, règles de confidentialité) ?
+  - Réponse :
 - Comment vérifiez-vous le code produit par une IA avant de l'utiliser ?
-- Un exemple où l'IA vous a fait gagner du temps, et un exemple où elle vous en a fait perdre ou vous a induit en erreur :
-- Selon vous, comment l'IA va-t-elle changer les métiers du logiciel (développeur, architecte, testeur, data) d'ici 5 ans ? Quelles compétences deviennent plus importantes, lesquelles moins ?
-- Souhaitez-vous que le module intègre l'IA (par exemple l'utiliser pour générer des tests ou refactorer, puis critiquer le résultat) ? [ ] Oui &nbsp;&nbsp; [ ] Non &nbsp;&nbsp; [ ] Sans avis
+  - Réponse :
+- Un exemple où l'IA vous a fait gagner du temps :
+  - Réponse :
+- Un exemple où l'IA vous a fait perdre du temps ou vous a induit en erreur :
+  - Réponse :
+- Selon vous, comment l'IA va-t-elle changer les métiers du logiciel (développeur, architecte, testeur, data) d'ici 5 ans ?
+  - Réponse :
+- Quelles compétences deviennent plus importantes, lesquelles moins ?
+  - Réponse :
+- Souhaitez-vous que le module intègre l'IA (par exemple l'utiliser pour générer des tests ou refactorer, puis critiquer le résultat) ?
+  - [ ] Oui
+  - [ ] Non
+  - [ ] Sans avis
 
 ## 7. Attentes
 
