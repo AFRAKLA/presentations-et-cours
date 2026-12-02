@@ -50,41 +50,60 @@ Autres langages ou outils que vous utilisez :
 
 ## 4. Patrons et architectures
 
-Indiquez ce que vous connaissez déjà, même vaguement.
+1. **Connaissances.** Indiquez ce que vous connaissez déjà, même vaguement.
 
-| Notion | Connue ? (Oui / Un peu / Non) | Où l'avez-vous rencontrée ? |
-| --- | --- | --- |
-| Patrons de conception (GoF) : fabrique, singleton, observateur, stratégie… | | |
-| Injection de dépendances / inversion de contrôle | | |
-| Architecture en couches, MVC | | |
-| Monolithe modulaire | | |
-| Architecture hexagonale (ports et adaptateurs) | | |
-| Vertical Slice Architecture | | |
-| CQRS | | |
-| Event sourcing | | |
-| Architectures événementielles, bus de messages | | |
-| Principes SOLID | | |
-| Clean code | | |
-| Pyramide de tests, tests d'architecture | | |
+   | Notion                                                                     | Connue ? (Oui / Un peu / Non) | Où l'avez-vous rencontrée ? |
+   | -------------------------------------------------------------------------- | ----------------------------- | --------------------------- |
+   | Patrons de conception (GoF) : fabrique, singleton, observateur, stratégie… |                               |                             |
+   | Injection de dépendances / inversion de contrôle                           |                               |                             |
+   | Architecture en couches, MVC                                               |                               |                             |
+   | Monolithe modulaire                                                        |                               |                             |
+   | Architecture hexagonale (ports et adaptateurs)                             |                               |                             |
+   | Vertical Slice Architecture                                                |                               |                             |
+   | CQRS                                                                       |                               |                             |
+   | Event sourcing                                                             |                               |                             |
+   | Architectures événementielles, bus de messages                             |                               |                             |
+   | Principes SOLID                                                            |                               |                             |
+   | Clean code                                                                 |                               |                             |
+   | Pyramide de tests, tests d'architecture                                    |                               |                             |
 
 ## 5. Ce que vous avez déjà mis en pratique
 
-Décrivez en quelques lignes un projet, un code ou une architecture que vous avez conçu ou fait évoluer. Indiquez le langage, la taille approximative et ce qui vous a posé problème.
+1. **Projet.** Décrivez en quelques lignes un projet, un code ou une architecture que vous avez conçu ou fait évoluer.
+
+   | Élément                                                                         | Votre réponse |
+   | ------------------------------------------------------------------------------- | ------------- |
+   | Description du projet                                                           |               |
+   | Langage                                                                         |               |
+   | Taille approximative (lignes de code, nombre de classes, nombre d'utilisateurs) |               |
+   | Ce qui vous a posé problème                                                     |               |
 
 ## 6. Attentes
 
-- Qu'attendez-vous de ce module ? (trois points au maximum)
-  1.
-  2.
-  3.
-- Quelle utilisation professionnelle prévoyez-vous des patrons et architectures vus en cours ?
-- Un sujet que vous voudriez absolument voir traiter, ou au contraire éviter :
-- Préférez-vous des exercices plutôt : [ ] en binôme &nbsp;&nbsp; [ ] seul &nbsp;&nbsp; [ ] indifférent
+1. **Objectifs du module.** Qu'attendez-vous de ce module ? (trois points au maximum)
+
+   | N°  | Attente |
+   | --- | ------- |
+   | 1   |         |
+   | 2   |         |
+   | 3   |         |
+
+2. **Autres attentes.** Répondez à chaque question.
+
+   | Question                                                                                     | Votre réponse |
+   | -------------------------------------------------------------------------------------------- | ------------- |
+   | Quelle utilisation professionnelle prévoyez-vous des patrons et architectures vus en cours ? |               |
+   | Un sujet que vous voudriez absolument voir traiter, ou au contraire éviter                   |               |
+   | Préférez-vous des exercices plutôt : en binôme, seul, ou indifférent ?                       |               |
 
 ## 7. Pour finir
 
-- Une question que vous vous posez sur le sujet :
-- Autre chose que l'enseignant doit savoir sur votre situation pour bien vous accompagner ?
+1. **Questions.** Répondez à chaque question.
+
+   | Question                                                                                  | Votre réponse |
+   | ----------------------------------------------------------------------------------------- | ------------- |
+   | Une question que vous vous posez sur le sujet                                             |               |
+   | Autre chose que l'enseignant doit savoir sur votre situation pour bien vous accompagner ? |               |
 
 ---
 
