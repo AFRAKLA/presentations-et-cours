@@ -27,26 +27,32 @@ Les réponses sont utilisées uniquement pour préparer le module. Ne mettez pas
 
 ## 3. Langages et outils
 
-Indiquez votre niveau dans chaque domaine : **0** = jamais utilisé, **1** = notions, **2** = pratique régulière, **3** = à l'aise, je peux enseigner.
+1. **Niveau par domaine.** Indiquez votre niveau dans chaque domaine : **0** = jamais utilisé, **1** = notions, **2** = pratique régulière, **3** = à l'aise, je peux enseigner.
 
-| Domaine | Niveau (0-3) | Commentaire |
-| --- | --- | --- |
-| Programmation orientée objet | | |
-| Java | | |
-| C# / .NET | | |
-| TypeScript / JavaScript | | |
-| Python | | |
-| Tests unitaires | | |
-| TDD (développement piloté par les tests) | | |
-| Git et travail en équipe | | |
-| Docker / conteneurs | | |
-| API REST / HTTP | | |
-| UML et modélisation | | |
-| Bases de données relationnelles | | |
-| Messagerie (RabbitMQ, Kafka, ou équivalent) | | |
-| Cloud (AWS, Azure, GCP, ou équivalent) | | |
+   | Domaine                                     | Niveau (0-3) | Commentaire |
+   | ------------------------------------------- | ------------ | ----------- |
+   | Programmation orientée objet                |              |             |
+   | Java                                        |              |             |
+   | C# / .NET                                   |              |             |
+   | TypeScript / JavaScript                     |              |             |
+   | Python                                      |              |             |
+   | Tests unitaires                             |              |             |
+   | TDD (développement piloté par les tests)    |              |             |
+   | Git et travail en équipe                    |              |             |
+   | Docker / conteneurs                         |              |             |
+   | API REST / HTTP                             |              |             |
+   | UML et modélisation                         |              |             |
+   | Bases de données relationnelles             |              |             |
+   | Messagerie (RabbitMQ, Kafka, ou équivalent) |              |             |
+   | Cloud (AWS, Azure, GCP, ou équivalent)      |              |             |
 
-Autres langages ou outils que vous utilisez :
+2. **Autres langages ou outils.** Ajoutez ceux que vous utilisez.
+
+   | Langage ou outil | Niveau (0-3) | Commentaire |
+   | ---------------- | ------------ | ----------- |
+   |                  |              |             |
+   |                  |              |             |
+   |                  |              |             |
 
 ## 4. Patrons et architectures
 
