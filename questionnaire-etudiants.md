@@ -126,14 +126,19 @@ Cochez les cases avec un `x` (`[x]`). Écrivez vos réponses sous chaque « Rép
 ## 7. Attentes
 
 - Qu'attendez-vous de ce module ? (trois points au maximum)
-  1. Réponse :
-  2. Réponse :
-  3. Réponse :
+  - Attente 1 :
+  - Attente 2 :
+  - Attente 3 :
 - Quelle utilisation professionnelle prévoyez-vous des patrons et architectures vus en cours ?
   - Réponse :
-- Un sujet que vous voudriez absolument voir traiter, ou au contraire éviter :
+- Un sujet que vous voudriez absolument voir traiter :
   - Réponse :
-- Préférez-vous des exercices plutôt : [ ] en binôme &nbsp;&nbsp; [ ] seul &nbsp;&nbsp; [ ] indifférent
+- Un sujet que vous voudriez éviter :
+  - Réponse :
+- Préférez-vous des exercices plutôt :
+  - [ ] en binôme
+  - [ ] seul
+  - [ ] indifférent
 
 ## 8. Pour finir
 
