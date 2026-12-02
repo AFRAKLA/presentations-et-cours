@@ -86,7 +86,19 @@ Les réponses sont utilisées uniquement pour préparer le module. Ne mettez pas
 - Ce qui vous a posé problème :
   - Réponse :
 
-## 6. Attentes
+## 6. Usage de l'IA
+
+- Utilisez-vous des outils d'IA générative (ChatGPT, Claude, Copilot, Cursor, etc.) dans la vie courante ? [ ] Jamais &nbsp;&nbsp; [ ] Parfois &nbsp;&nbsp; [ ] Souvent &nbsp;&nbsp; [ ] Tous les jours
+- Et pour vos études (rédaction, compréhension de cours, révisions) ? Lesquels et pour quoi faire :
+- Dans le développement logiciel, que faites-vous avec l'IA ?
+  [ ] Compléter du code &nbsp;&nbsp; [ ] Générer des fonctions ou des classes &nbsp;&nbsp; [ ] Écrire des tests &nbsp;&nbsp; [ ] Refactorer &nbsp;&nbsp; [ ] Expliquer du code existant &nbsp;&nbsp; [ ] Déboguer &nbsp;&nbsp; [ ] Utiliser un agent de codage autonome &nbsp;&nbsp; [ ] Rien de tout cela
+- Votre entreprise d'alternance encadre-t-elle l'usage de l'IA (outils autorisés, interdits, règles de confidentialité) ? :
+- Comment vérifiez-vous le code produit par une IA avant de l'utiliser ?
+- Un exemple où l'IA vous a fait gagner du temps, et un exemple où elle vous en a fait perdre ou vous a induit en erreur :
+- Selon vous, comment l'IA va-t-elle changer les métiers du logiciel (développeur, architecte, testeur, data) d'ici 5 ans ? Quelles compétences deviennent plus importantes, lesquelles moins ?
+- Souhaitez-vous que le module intègre l'IA (par exemple l'utiliser pour générer des tests ou refactorer, puis critiquer le résultat) ? [ ] Oui &nbsp;&nbsp; [ ] Non &nbsp;&nbsp; [ ] Sans avis
+
+## 7. Attentes
 
 - Qu'attendez-vous de ce module ? (trois points au maximum)
   1. Réponse :
@@ -98,7 +110,7 @@ Les réponses sont utilisées uniquement pour préparer le module. Ne mettez pas
   - Réponse :
 - Préférez-vous des exercices plutôt : [ ] en binôme &nbsp;&nbsp; [ ] seul &nbsp;&nbsp; [ ] indifférent
 
-## 7. Pour finir
+## 8. Pour finir
 
 - Une question que vous vous posez sur le sujet :
   - Réponse :
