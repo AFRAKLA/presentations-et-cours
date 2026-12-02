@@ -75,41 +75,35 @@ Les réponses sont utilisées uniquement pour préparer le module. Ne mettez pas
 
 ## 5. Ce que vous avez déjà mis en pratique
 
-1. **Projet.** Décrivez en quelques lignes un projet, un code ou une architecture que vous avez conçu ou fait évoluer.
+Écrivez vos réponses sous chaque « Réponse : ». Vous pouvez continuer sur plusieurs lignes, en les indentant de 4 espaces.
 
-   | Élément                                                                         | Votre réponse |
-   | ------------------------------------------------------------------------------- | ------------- |
-   | Description du projet                                                           |               |
-   | Langage                                                                         |               |
-   | Taille approximative (lignes de code, nombre de classes, nombre d'utilisateurs) |               |
-   | Ce qui vous a posé problème                                                     |               |
+- Décrivez en quelques lignes un projet, un code ou une architecture que vous avez conçu ou fait évoluer.
+  - Réponse :
+- Langage :
+  - Réponse :
+- Taille approximative (lignes de code, nombre de classes, nombre d'utilisateurs) :
+  - Réponse :
+- Ce qui vous a posé problème :
+  - Réponse :
 
 ## 6. Attentes
 
-1. **Objectifs du module.** Qu'attendez-vous de ce module ? (trois points au maximum)
-
-   | N°  | Attente |
-   | --- | ------- |
-   | 1   |         |
-   | 2   |         |
-   | 3   |         |
-
-2. **Autres attentes.** Répondez à chaque question.
-
-   | Question                                                                                     | Votre réponse |
-   | -------------------------------------------------------------------------------------------- | ------------- |
-   | Quelle utilisation professionnelle prévoyez-vous des patrons et architectures vus en cours ? |               |
-   | Un sujet que vous voudriez absolument voir traiter, ou au contraire éviter                   |               |
-   | Préférez-vous des exercices plutôt : en binôme, seul, ou indifférent ?                       |               |
+- Qu'attendez-vous de ce module ? (trois points au maximum)
+  1. Réponse :
+  2. Réponse :
+  3. Réponse :
+- Quelle utilisation professionnelle prévoyez-vous des patrons et architectures vus en cours ?
+  - Réponse :
+- Un sujet que vous voudriez absolument voir traiter, ou au contraire éviter :
+  - Réponse :
+- Préférez-vous des exercices plutôt : [ ] en binôme &nbsp;&nbsp; [ ] seul &nbsp;&nbsp; [ ] indifférent
 
 ## 7. Pour finir
 
-1. **Questions.** Répondez à chaque question.
-
-   | Question                                                                                  | Votre réponse |
-   | ----------------------------------------------------------------------------------------- | ------------- |
-   | Une question que vous vous posez sur le sujet                                             |               |
-   | Autre chose que l'enseignant doit savoir sur votre situation pour bien vous accompagner ? |               |
+- Une question que vous vous posez sur le sujet :
+  - Réponse :
+- Autre chose que l'enseignant doit savoir sur votre situation pour bien vous accompagner ?
+  - Réponse :
 
 ---
 
